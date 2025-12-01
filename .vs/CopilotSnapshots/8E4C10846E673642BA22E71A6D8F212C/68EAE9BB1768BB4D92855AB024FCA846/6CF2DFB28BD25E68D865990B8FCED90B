@@ -1,0 +1,8 @@
+﻿#pragma once
+class User
+{
+private:
+	int id_;
+	int name_;
+};
+

@@ -1,0 +1,8 @@
+﻿{
+  "name": "studentcrud",
+  "version": "1.0.0",
+  "builtin-baseline": "c8696863d371ab7f46545af2bf2c0ae46b0de0c8",
+  "dependencies": [
+    "mongo-cxx-driver"
+  ]
+}
